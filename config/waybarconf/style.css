@@ -1,0 +1,94 @@
+* {
+  font-family: "JetBrains Mono";
+}
+
+/*
+#waybar {
+  background: #171717;
+  color: #fff;
+}
+
+*/
+window#waybar {
+  border: 2px solid #805b32;
+}
+
+window#waybar {
+  background-color: rgba(23, 23, 23, 0.99);
+  border: none;
+  border: 2px solid #805b32;
+}
+
+#waybar {
+  background-color: transparent;
+  color: #fff;
+}
+
+#clock {
+  color: #fff;
+}
+
+#tray {
+  padding-right: 8px;
+  padding-left: 8px;
+  color: #a77a43;
+}
+
+#workspaces button {
+  color: #ffffff;
+  padding-left: 4px;
+  padding-right: 4px;
+  border-radius: 0;
+  background: none;
+  border: none;
+  text-shadow: none;
+  box-shadow: none;
+  transition: none;
+  -gtk-icon-shadow: none;
+  -gtk-icon-effect: none;
+}
+
+#workspaces button:hover {
+  background-color: #805b32;
+  color: #ffffff;
+}
+
+#workspaces button.focused {
+  background-color: #805b32;
+  color: #ffffff;
+}
+
+#window {
+  color: #ffffff;
+}
+
+#network {
+  color: #ffffff;
+  margin-right: 16px;
+}
+
+#pulseaudio {
+  color: #ffffff;
+  margin-right: 4px;
+}
+
+#cpu {
+  color: #ffffff;
+  margin-right: 4px;
+}
+
+#temperature {
+  color: #ffffff;
+  margin-right: 4px;
+}
+
+#memory {
+  color: #ffffff;
+  padding-left: 6px;
+  margin-right: 4px;
+}
+
+#custom-powermenu {
+  color: #ffffff;
+  margin-right: 4px;
+}

@@ -1,0 +1,19 @@
+# Take a look at the mako manpage with the command:
+#   man 5 mako
+# To view all configuration options.
+
+font=JetBrainsMono Nerd Font 12
+sort=-time
+layer=overlay
+background-color=#171009cc
+width=300
+height=700
+margin=20
+border-size=2
+border-color=#C48647
+max-icon-size=64
+default-timeout=10000
+ignore-timeout=1
+progress-color=over #ffffff
+anchor=top-right
+

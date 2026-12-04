@@ -1,0 +1,8 @@
+[General]
+disabledTrayIcon=true
+showStartupLaunchMessage=false
+drawColor=#805b32
+uiColor=#805b32
+contrastUiColor=#493a2b
+disabledGrimWarning=true
+useGrimAdapter=true

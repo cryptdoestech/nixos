@@ -1,0 +1,28 @@
+[main]
+font=JetBrainsMono Nerd Font:size=13
+prompt="open: "
+width=45
+lines=12
+tabs=4
+horizontal-pad=20
+vertical-pad=12
+inner-pad=8
+layer=overlay
+exit-on-keyboard-focus-loss=yes
+icons-enabled=no
+exit-on-keyboard-focus-loss=no
+
+[colors]
+background=080602aa
+text=ffffffff
+match=b5b5b5ff
+selection=805b32ff
+selection-text=ffffffff
+selection-match=b5b5b5ff
+border=805b32ff
+prompt=ffffffff
+input=ffffffff
+
+[border]
+width=2
+radius=0
